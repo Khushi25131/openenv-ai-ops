@@ -1,0 +1,15 @@
+name: ai-ops-env
+version: 1.0
+
+environment:
+  entrypoint: app.env:OpsEnv
+
+tasks:
+  - name: easy
+  - name: medium
+  - name: hard
+
+api:
+  reset: /reset
+  step: /step
+  state: /state
